@@ -1,0 +1,7 @@
+#!/bin/sh
+# Starts VEGAM 2 with its own settings and libraries, wherever this folder is.
+set -eu
+here=$(CDPATH= cd -- "$(dirname -- "$(readlink -f -- "$0")")" && pwd)
+cd "$here"
+export LD_LIBRARY_PATH="$here/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+exec "$here/next-chess" classic --config="$here/vegam.config" --weights="$here/model.onnx" "$@"

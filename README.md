@@ -5,6 +5,8 @@
 
 **A personally built and trained neural chess evaluator, paired with Lc0-derived search.**
 
+**New: [VEGAM 2](vegam2/README.md)**, trained from scratch on 801 million positions. Everything below is about VEGAM 1.
+
 By [Remmy Victor · @vikta03](https://github.com/vikta03)
 
 [Play with it](docs/INSTALL.md) · [Inside the network](book/README.md) · [Architecture](docs/ARCHITECTURE.md) · [Experiments](research/README.md) · [Downloads](https://github.com/vikta03/vegam/releases)
